@@ -5,7 +5,110 @@
 min_request_interval_seconds = 0.15
 raw_dir = "data/raw/edgar"
 
+# Watchlist: CIKs and names confirmed with `python -m contractor_watch.lookup` against
+# SEC company_tickers.json (issue #8). Names are short display names, not SEC titles.
+
 [[watchlist]]
 ticker = "TPC"
 name = "Tutor Perini"
 cik = 77543
+
+[[watchlist]]
+ticker = "GVA"
+name = "Granite Construction"
+cik = 861459
+
+[[watchlist]]
+ticker = "STRL"
+name = "Sterling Infrastructure"
+cik = 874238
+
+[[watchlist]]
+ticker = "PRIM"
+name = "Primoris Services"
+cik = 1361538
+
+[[watchlist]]
+ticker = "MTZ"
+name = "MasTec"
+cik = 15615
+
+[[watchlist]]
+ticker = "DY"
+name = "Dycom Industries"
+cik = 67215
+
+[[watchlist]]
+ticker = "EME"
+name = "EMCOR"
+cik = 105634
+
+[[watchlist]]
+ticker = "FLR"
+name = "Fluor"
+cik = 1124198
+
+[[watchlist]]
+ticker = "ACM"
+name = "AECOM"
+cik = 868857
+
+[[watchlist]]
+ticker = "LMB"
+name = "Limbach Holdings"
+cik = 1606163
+
+[[watchlist]]
+ticker = "PWR"
+name = "Quanta Services"
+cik = 1050915
+
+[[watchlist]]
+ticker = "FIX"
+name = "Comfort Systems USA"
+cik = 1035983
+
+[[watchlist]]
+ticker = "MYRG"
+name = "MYR Group"
+cik = 700923
+
+[[watchlist]]
+ticker = "IESC"
+name = "IES Holdings"
+cik = 1048268
+
+[[watchlist]]
+ticker = "ROAD"
+name = "Construction Partners"
+cik = 1718227
+
+[[watchlist]]
+ticker = "SLND"
+name = "Southland Holdings"
+cik = 1883814
+
+[[watchlist]]
+ticker = "SHIM"
+name = "Shimmick"
+cik = 1887944
+
+[[watchlist]]
+ticker = "AGX"
+name = "Argan"
+cik = 100591
+
+[[watchlist]]
+ticker = "MTRX"
+name = "Matrix Service"
+cik = 866273
+
+[[watchlist]]
+ticker = "KBR"
+name = "KBR"
+cik = 1357615
+
+[[watchlist]]
+ticker = "J"
+name = "Jacobs Solutions"
+cik = 52988
