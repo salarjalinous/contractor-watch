@@ -1,0 +1,28 @@
+{
+  "cik": 1234567,
+  "entityName": "Example Builders Inc",
+  "facts": {
+    "us-gaap": {
+      "AssetsCurrent": {
+        "label": "Assets, Current",
+        "description": "Synthetic test data.",
+        "units": {
+          "USD": [
+            {"end": "2026-06-30", "val": 1000000000, "accn": "0000000000-26-000001", "fy": 2026, "fp": "Q2", "form": "10-Q", "filed": "2026-08-05"},
+            {"end": "2026-09-30", "val": 1100000000, "accn": "0000000000-26-000002", "fy": 2026, "fp": "Q3", "form": "10-Q", "filed": "2026-11-04"}
+          ]
+        }
+      },
+      "LiabilitiesCurrent": {
+        "label": "Liabilities, Current",
+        "description": "Synthetic test data.",
+        "units": {
+          "USD": [
+            {"end": "2026-06-30", "val": 800000000, "accn": "0000000000-26-000001", "fy": 2026, "fp": "Q2", "form": "10-Q", "filed": "2026-08-05"},
+            {"end": "2026-09-30", "val": 850000000, "accn": "0000000000-26-000002", "fy": 2026, "fp": "Q3", "form": "10-Q", "filed": "2026-11-04"}
+          ]
+        }
+      }
+    }
+  }
+}

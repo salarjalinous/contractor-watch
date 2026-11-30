@@ -1,0 +1,11 @@
+# contractor-watch settings. All thresholds and settings live here.
+
+[edgar]
+# Minimum seconds between SEC requests (0.15 s is about 6-7 requests per second; the SEC limit is 10).
+min_request_interval_seconds = 0.15
+raw_dir = "data/raw/edgar"
+
+[[watchlist]]
+ticker = "TPC"
+name = "Tutor Perini"
+cik = 77543
