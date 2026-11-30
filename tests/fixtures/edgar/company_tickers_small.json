@@ -1,0 +1,4 @@
+{
+  "0": {"cik_str": 1234567, "ticker": "EXB", "title": "Example Builders Inc"},
+  "1": {"cik_str": 7654321, "ticker": "SMPL", "title": "Sample Construction Co"}
+}
