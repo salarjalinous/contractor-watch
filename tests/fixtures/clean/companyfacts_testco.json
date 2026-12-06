@@ -1,0 +1,1042 @@
+{
+ "cik": 9999999,
+ "entityName": "Testco Builders Inc (synthetic)",
+ "facts": {
+  "us-gaap": {
+   "AssetsCurrent": {
+    "label": "AssetsCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 900,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 1000,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 1100,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 1200,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 1300,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 1400,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      },
+      {
+       "end": "2024-12-31",
+       "val": 900,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2024-12-31",
+       "val": 900,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2024-12-31",
+       "val": 900,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2024-12-31",
+       "val": 900,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 1300,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 1250,
+       "accn": "0000000000-25-000005",
+       "fy": 2025,
+       "fp": "Q3",
+       "form": "10-Q/A",
+       "filed": "2025-12-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 999999,
+       "accn": "0000000000-26-000003",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "8-K",
+       "filed": "2026-06-01"
+      }
+     ]
+    }
+   },
+   "LiabilitiesCurrent": {
+    "label": "LiabilitiesCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 700,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 800,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 850,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 900,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 950,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 1000,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": {
+    "label": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 500,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 520,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 540,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 560,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 580,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 600,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "StockholdersEquity": {
+    "label": "StockholdersEquity",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 450,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 470,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 510,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 530,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 550,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "Liabilities": {
+    "label": "Liabilities",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 1400,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 1500,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 1600,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 1700,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 1900,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "LiabilitiesAndStockholdersEquity": {
+    "label": "LiabilitiesAndStockholdersEquity",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 1900,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 2020,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 2200,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 2260,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 2400,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 2500,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "TemporaryEquityCarryingAmountAttributableToParent": {
+    "label": "TemporaryEquityCarryingAmountAttributableToParent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-12-31",
+       "val": 20,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "Goodwill": {
+    "label": "Goodwill",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 300,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 300,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 300,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 300,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 300,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "IntangibleAssetsNetIncludingGoodwill": {
+    "label": "IntangibleAssetsNetIncludingGoodwill",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2026-03-31",
+       "val": 380,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "IntangibleAssetsNetExcludingGoodwill": {
+    "label": "IntangibleAssetsNetExcludingGoodwill",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 80,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 80,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 80,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 80,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "FiniteLivedIntangibleAssetsNet": {
+    "label": "FiniteLivedIntangibleAssetsNet",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2026-03-31",
+       "val": 60,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "IndefiniteLivedIntangibleAssetsExcludingGoodwill": {
+    "label": "IndefiniteLivedIntangibleAssetsExcludingGoodwill",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2026-03-31",
+       "val": 15,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "CashAndCashEquivalentsAtCarryingValue": {
+    "label": "CashAndCashEquivalentsAtCarryingValue",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 50,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 50,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 50,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 50,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 50,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "ContractWithCustomerAssetNetCurrent": {
+    "label": "ContractWithCustomerAssetNetCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 200,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 200,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 200,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 200,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2026-03-31",
+       "val": 200,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "ContractWithCustomerAssetNet": {
+    "label": "ContractWithCustomerAssetNet",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-12-31",
+       "val": 210,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "ContractWithCustomerLiabilityCurrent": {
+    "label": "ContractWithCustomerLiabilityCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2024-12-31",
+       "val": 150,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "end": "2025-03-31",
+       "val": 150,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-06-30",
+       "val": 150,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-09-30",
+       "val": 150,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 150,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "ContractWithCustomerLiability": {
+    "label": "ContractWithCustomerLiability",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2026-03-31",
+       "val": 170,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "PrepaidExpenseAndOtherAssetsCurrent": {
+    "label": "PrepaidExpenseAndOtherAssetsCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-03-31",
+       "val": 40,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 45,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "PrepaidExpenseCurrent": {
+    "label": "PrepaidExpenseCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-06-30",
+       "val": 35,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "end": "2025-12-31",
+       "val": 25,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "OtherAssetsCurrent": {
+    "label": "OtherAssetsCurrent",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "end": "2025-09-30",
+       "val": 30,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      }
+     ]
+    }
+   },
+   "RevenueFromContractWithCustomerExcludingAssessedTax": {
+    "label": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "start": "2024-01-01",
+       "end": "2024-12-31",
+       "val": 400,
+       "accn": "0000000000-25-000001",
+       "fy": 2024,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2025-02-20"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-03-31",
+       "val": 100,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-06-30",
+       "val": 230,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      },
+      {
+       "start": "2025-07-01",
+       "end": "2025-09-30",
+       "val": 140,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-09-30",
+       "val": 370,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 520,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "Revenues": {
+    "label": "Revenues",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "start": "2025-07-01",
+       "end": "2025-09-30",
+       "val": 150,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "start": "2026-01-01",
+       "end": "2026-03-31",
+       "val": 160,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   },
+   "GrossProfit": {
+    "label": "GrossProfit",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "start": "2025-01-01",
+       "end": "2025-03-31",
+       "val": 30,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "start": "2025-07-01",
+       "end": "2025-09-30",
+       "val": 42,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-09-30",
+       "val": 112,
+       "accn": "0000000000-25-000004",
+       "fy": 2026,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-11-01"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-12-31",
+       "val": 156,
+       "accn": "0000000000-26-000001",
+       "fy": 2025,
+       "fp": "FY",
+       "form": "10-K",
+       "filed": "2026-02-20"
+      }
+     ]
+    }
+   },
+   "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization": {
+    "label": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "start": "2025-01-01",
+       "end": "2025-03-31",
+       "val": 70,
+       "accn": "0000000000-25-000002",
+       "fy": 2025,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2025-05-01"
+      },
+      {
+       "start": "2025-01-01",
+       "end": "2025-06-30",
+       "val": 160,
+       "accn": "0000000000-25-000003",
+       "fy": 2025,
+       "fp": "Q2",
+       "form": "10-Q",
+       "filed": "2025-08-01"
+      }
+     ]
+    }
+   },
+   "CostOfRevenue": {
+    "label": "CostOfRevenue",
+    "description": "Synthetic test data.",
+    "units": {
+     "USD": [
+      {
+       "start": "2026-01-01",
+       "end": "2026-03-31",
+       "val": 110,
+       "accn": "0000000000-26-000002",
+       "fy": 2026,
+       "fp": "Q1",
+       "form": "10-Q",
+       "filed": "2026-05-01"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

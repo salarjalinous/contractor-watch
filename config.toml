@@ -112,3 +112,45 @@ cik = 1357615
 ticker = "J"
 name = "Jacobs Solutions"
 cik = 52988
+
+# Cleaning (issue #3): map XBRL tags to standard fields, one row per company per quarter.
+# See docs/specs/clean-financials.md for the rules behind each setting.
+[clean]
+start_date = "2018-01-01"          # rows with a period end on or after this date are written
+clean_dir = "data/clean"
+forms = ["10-Q", "10-Q/A", "10-K", "10-K/A", "10-KT"]
+quarter_days = [80, 100]           # 3-month duration window (covers 13- and 14-week quarters)
+annual_days = [350, 380]           # fiscal-year duration window (52/53-week years)
+ytd_slack_days = 15                # YTD window is fiscal_quarter * 91 days +/- this
+balance_tolerance = 0.0005         # |L&SE - liabilities - equity - temp equity| / L&SE allowed
+tag_conflict_tolerance = 0.005     # relative gap between priority tags that is logged
+tag_conflict_fields = ["revenue"]
+scale_mismatch_ratio = 900         # restated values this many times apart are a scale error
+fiscal_year_rollback_days = 7      # a fiscal year ending Jan 1-7 is labelled with the prior year (52/53-week years)
+vintage_tie_tolerance = 0.05      # latest-filed pair is kept unless another pairing scores better by more than this
+nonnegative_fields = ["revenue"]   # derived quarters for these fields are never negative
+
+# Ordered tag priority per field. The first tag with a value for the period wins.
+[clean.tags]
+current_assets = ["AssetsCurrent"]
+current_liabilities = ["LiabilitiesCurrent"]
+total_equity = ["StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest", "StockholdersEquity"]
+total_liabilities = ["Liabilities"]
+liabilities_and_equity = ["LiabilitiesAndStockholdersEquity"]
+revenue = ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "RevenueFromContractWithCustomerIncludingAssessedTax"]
+gross_profit = ["GrossProfit"]
+cost_of_revenue = ["CostOfRevenue", "CostOfGoodsAndServicesSold"]
+cost_of_revenue_excl_da = ["CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization"]
+goodwill = ["Goodwill"]
+intangibles_incl_goodwill = ["IntangibleAssetsNetIncludingGoodwill"]
+intangibles = ["IntangibleAssetsNetExcludingGoodwill"]
+intangibles_parts = ["FiniteLivedIntangibleAssetsNet", "IndefiniteLivedIntangibleAssetsExcludingGoodwill"]
+parent_equity = ["StockholdersEquity"]
+temporary_equity = ["TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterest"]
+temporary_equity_parts = ["TemporaryEquityCarryingAmountAttributableToParent", "RedeemableNoncontrollingInterestEquityCarryingAmount"]
+cash = ["CashAndCashEquivalentsAtCarryingValue"]
+contract_assets = ["ContractWithCustomerAssetNetCurrent"]
+contract_assets_unqualified = ["ContractWithCustomerAssetNet"]
+contract_liabilities = ["ContractWithCustomerLiabilityCurrent"]
+contract_liabilities_unqualified = ["ContractWithCustomerLiability"]
+prepaid_and_other_current = ["PrepaidExpenseAndOtherAssetsCurrent", "PrepaidExpenseCurrent", "OtherAssetsCurrent"]
