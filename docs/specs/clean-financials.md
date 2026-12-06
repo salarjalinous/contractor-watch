@@ -126,11 +126,11 @@ On the real data this gives J FY2022 Q4 3.88B, J FY2024 Q4 2.96B, GVA 2019 Q4 88
 
 ## 4a. Conservative analysis policy (applied in #4)
 The cleaning stage applies none of this; it only guarantees the inputs exist.
-- **Adjusted net worth** = parent_equity − goodwill − intangibles − temporary_equity. If parent_equity, goodwill, intangibles or temporary_equity is missing (null), adjusted net worth is null and flagged. It is never computed as if a missing value were zero. A `verified_zero` temporary equity is a real zero.
+- **Adjusted net worth** = parent_equity − goodwill − intangibles. Temporary equity is reported outside `StockholdersEquity`, so it is already excluded from parent_equity and is not deducted again. If parent_equity, goodwill or intangibles is missing (null), adjusted net worth is null and flagged. It is never computed as if a missing value were zero.
 - **Prepaid and other current assets are reclassified from current to noncurrent, not deducted.** Adjusted working capital = (current_assets − prepaid_and_other_current) − current_liabilities. Adjusted net worth is unaffected. If all three prepaid tags are missing, #4 reclassifies 0 and flags "prepaid not separately reported."
 - **Contract assets haircut:** optional, set in config (`[metrics.haircuts]`, default 0%). Values with method `unqualified_tag` come from a tag that may include noncurrent amounts. Using them as current is conservative for contract liabilities (overbillings may be overstated). For contract assets it can overstate underbillings, so #4 notes the method on any flag.
 - **Retainage:** public filings don't break out retainage receivable (none of the 21 companies tag it), so no retainage adjustment is applied.
-- **Total liabilities for leverage** include temporary_equity, so redeemable equity counts as a liability.
+- **Total liabilities for leverage** = total_liabilities + temporary_equity, so redeemable equity counts as a liability. This is the only place temporary equity is used. A `verified_zero` temporary equity is a real zero. If temporary_equity is null, leverage is null and flagged, not computed as if it were zero.
 - **Restatements:** flags use the latest filed figure and note the restatement, using `restated_fields`.
 
 ## 5. Code layout
